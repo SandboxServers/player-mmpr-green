@@ -12,3 +12,8 @@
 - 17:59 act: {"actions":[{"do":"goto","target":{"x":-932,"y":73,"z":-3040}}],"say":"Enderman on me, I am moving away east toward the stores hall. Clark, come with me.","intent":{"goal":"flee_enderman_to_hall","pro
 - 17:59 act: {"actions":[{"do":"note","text":"Night 1236: got clear of the enderman, reached the stores hall at -932,71,-3040 with both wooden swords in my pack. Health 20, hunger 20. Group nearby."}],"say":"Tommy
 - 18:07 act: {"actions":[{"do":"note","text":"Dawn 1237: Trini named a leg west to x-990, z-3047 for Zack, Jason and Billy. I was not named, so I hold at the stores hall. Health 20, hunger 20, two wooden swords."}
+- 18:19 act: {"actions":[{"do":"note","text":"Night 1237: at the stores hall in the group's sight, health 20, hunger 20. Not named on Trini's leg, so I hold still and place nothing."}],"say":"Tommy at the stores h
+- 18:27 act: {"actions":[{"do":"note","text":"Dawn 1238: held still at the stores hall through the night, health 20, hunger 20. Not named yet. Waiting for Trini or Data to name a daylight leg."}],"say":"Tommy at t
+- 18:30 act: {"actions":[{"do":"note","text":"Midday 1238: still at the stores hall, health 20, hunger 20. No leg has named me. Holding in sight and waiting."}]}
+- 18:38 act: {"actions":[{"do":"note","text":"Dusk 1238: still at the stores hall in the group's sight, health 20, hunger 20. Never named on a leg today. Handoff written; sleeping here with the group."}],"say":"To
+- 18:38 act: {"say":"Tommy at the bed row, night 1238. Health 20, hunger 20. Clark, Zeopink, Zeogreen, Billy and Beverly are in sight. I stay with the group and walk nowhere. If an enderman comes near, I move away
