@@ -1,1 +1,14 @@
 # Journal
+- Dawn 1235: at the row, health 20, hunger 20. Trini out searching for water and cows. Said I will walk only in her sight on a named leg. Waiting on the rest intent.
+- 17:34 act: {"say":"Tommy, at the row, dawn 1235. Health 20, hunger 20. I will not walk alone. Trini, when you name a leg with real coordinates, I will come in your sight.","intent":{"goal":"wait_for_named_leg","
+- 17:39 act: {"say":"Tommy joining Trini's named leg to the stores hall at -920,73,-3040, in sight of the group.","intent":{"goal":"join_trini_stores_hall","program":"travel","arguments":{"target":{"x":-920,"y":73
+- 17:39 act: {"say":"Tommy at the stores hall, -920,71,-3040, in sight of Trini, Zack, Troi, Worf, Rocky, Lewis, Picard. Chests line the hall; a sign reads Food, Cooked Pork. Trini, what did the chests hold?"}
+- 17:39 act: {"say":"Tommy: I will leave the chests shut, since they are not ours to empty. I stay here in the group's sight. Trini, come back to the hall when you can."}
+- 17:44 act: {"say":"Tommy at the stores hall, dusk 1235. Health 20, hunger 20. Staying with the group tonight, nobody alone. Good night.","actions":[{"do":"sleep"}]}
+- 17:44 act: {"actions":[{"do":"note","text":"Dusk 1235: sleep started, 1 of 3 asleep. Zack beside me, group nearby. Enderman 11 blocks west, not approaching yet."}],"say":"Tommy sleeping near the beds at the stor
+- 17:46 act: {"actions":[{"do":"note","text":"Night 1236: enderman 2 blocks NW. I hold still, keep my eyes down, stay beside Zack."}],"say":"Tommy at the bed row, night 1236. Enderman close to the northwest. I wil
+- 17:56 act: {"actions":[{"do":"goto","target":{"x":-938,"y":73,"z":-3040}}],"say":"Tommy hit by the enderman, 15 health. Moving east toward the stores hall, away from it. Clark, come with me."}
+- 17:56 act: {"actions":[{"do":"note","text":"Respawned at -944,73,-3047 with nothing. Swords dropped at -943,73,-3053. Waiting until the enderman is gone and someone walks with me."}],"say":"Tommy died to an ende
+- 17:59 act: {"actions":[{"do":"goto","target":{"x":-932,"y":73,"z":-3040}}],"say":"Enderman on me, I am moving away east toward the stores hall. Clark, come with me.","intent":{"goal":"flee_enderman_to_hall","pro
+- 17:59 act: {"actions":[{"do":"note","text":"Night 1236: got clear of the enderman, reached the stores hall at -932,71,-3040 with both wooden swords in my pack. Health 20, hunger 20. Group nearby."}],"say":"Tommy
+- 18:07 act: {"actions":[{"do":"note","text":"Dawn 1237: Trini named a leg west to x-990, z-3047 for Zack, Jason and Billy. I was not named, so I hold at the stores hall. Health 20, hunger 20, two wooden swords."}
