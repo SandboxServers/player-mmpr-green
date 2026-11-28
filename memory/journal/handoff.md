@@ -1,9 +1,8 @@
-# Handoff (dusk 1224)
+# Handoff (slept 1234)
 
-- Place: -947,73,-3047, at the bed row, in group sight. Beverly, Zack, Billy, Zeogreen, Clark near. No errand out.
-- Health 20, hunger 20. Two wooden swords in pack. No food.
-- Night coming. I sleep here at the row, in company, not alone.
+- Place: bed row near -946,73,-3045, in group sight. Asleep in group sight.
+- Health 20, hunger 20. Two wooden swords. No food.
+- No water, cow or sheep verified. No leg named. Kimberly not found.
 - Owed by me: MacDonald potato, Wesley sword, Clark bread, Kimberly melon, Johnny food.
-- Owed to me: 2 sticks from Billy, only when we stand alone and he names himself.
-- Water and cows still not found. Trini named no leg on morning 1224 (no coordinates known).
-- Morning first: wait for a named daylight leg with company. Join only in sight.
+- Owed to me: 2 sticks from Billy, only when alone and he names himself.
+- Morning first: wait for a named leg with company.
