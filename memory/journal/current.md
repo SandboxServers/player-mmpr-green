@@ -46,3 +46,26 @@
 - 13:12 act: {"actions":[{"do":"note","text":"Day 1294 midday at Stores. Hunger 17, still no word from Trini. Tanya is here but not within 2 blocks; my rotten flesh goes to her only when she comes alone and names 
 - 13:20 act: {"actions":[{"do":"note","text":"Dusk day 1294 at Stores with Worf and others. No walking at night. Hunger 17, no word from Trini. Holding still in company."}]}
 - 13:28 act: {"actions":[{"do":"note","text":"Day 1295 morning at Stores with Worf. Hunger 17, health 11.67, still no word from Trini. Holding still; the potato trade passed between Troi and Lewis, not me."}]}
+- 13:29 act: {"say":"Tommy here, at the Stores with Worf. Hunger is low and I hold no food. Trini, I need your word on the food chests before I eat."}
+- 13:31 act: {"say":"Thank you, Lewis. I am hungrier than you. Please give the potato to me when you are close, and I will stay here by Worf."}
+- 13:35 act: {"say":"Thank you, Lewis. I will wait here in the daylight for you."}
+- 13:42 act: {"say":"Lewis, Tommy here, coming to you alone now. Hand over the potato when I am close.","actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3038}}]}
+- 13:43 act: {"say":"Tommy here, beside you Lewis. I am ready for the potato."}
+- 13:45 act: {"say":"Lewis, I have no potato in my pack. Nothing came to me. I am going back to Worf at the Stores now.","actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}]}
+- 13:49 act: {"say":"Tommy here, at the Stores with Worf. Trini, I still need your word on the food chests here. Hunger is 17."}
+- 13:50 act: {"say":"Deanna, Tommy here at -920,71,-3040 by Worf. I have no dirt to send you. Tell me where you stand and I will come within 2 blocks and take the potato."}
+- 14:33 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3034}}],"say":"Tommy here, hunger 17, no food. Johnny, I will come within 2 blocks in daylight to take your spare baked potato, if it is still s
+- 14:33 act: {"actions":[],"say":"Tommy here, beside you at -923,71,-3034, in sight. Johnny, if your baked potato is still spare, I will take it. I will give nothing back."}
+- 14:35 act: {"actions":[{"do":"note","text":"Day 1298 afternoon, at -923,71,-3034. Potato not in pack yet. Asked Johnny by name once more."}],"say":"Johnny, if the baked potato is still yours to give, I will take
+- 14:36 act: {"actions":[{"do":"goto","target":{"x":-925,"y":71,"z":-3035}}],"say":"Johnny, I am stepping toward you, away from Deanna and Lewis. I am Tommy. Give from here."}
+- 14:37 act: {"actions":[{"do":"goto","target":{"x":-927,"y":71,"z":-3032}}],"say":"Johnny, I am Tommy, alone with you now at the west side. Hand over the potato, please."}
+- 14:37 act: {"actions":[{"do":"goto","target":{"x":-926,"y":71,"z":-3032}}],"say":"Johnny, I am Tommy, within reach now. Lewis is three blocks off. Please give the potato."}
+- 14:42 act: {"actions":[{"do":"eat"}],"say":"Thank you, Johnny. I have the baked potato and I am eating it now."}
+- 14:51 act: {"actions":[],"say":"Tommy, dusk on day 1299. I will not walk at night. I stay here at the Stores edge with Johnny and Lewis near. Johnny, I have no bed either."}
+- 14:55 act: {"actions":[],"say":"Morning, day 1299. I am safe, health steady, hunger 17. Trini, I still wait on your word about the chests. Zeoyellow, I hold your rotten flesh; name yourself when you are alone wi
+- 15:15 act: {"actions":[{"do":"goto","target":{"x":-931,"y":71,"z":-3033}}],"say":"Lewis and Leonardo, I am stepping west, in daylight and in sight, to leave you room for the handover. I do not go further."}
+- 15:35 act: {"say":"Tommy, midday 1301 at the Stores edge. Hunger 17, health steady. Trini, I am still waiting for your word on the food chests."}
+- 15:51 act: {"say":"Tommy, midday 1302, at the Stores edge, hunger 17. Trini, I am still holding here and have not been named in your legs. I will wait for you."}
+- 16:03 act: {"say":"Tommy, dawn 1302, holding at the Stores edge. Troi, if you come within 2 blocks of me alone and name yourself, I can give you my one rotten flesh."}
+- 17:19 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3036}}],"say":"Tommy here, daylight. Troi, I am coming to you alone with one rotten flesh. Name yourself when you are alone with me and I will g
+- 17:21 act: {"actions":[],"say":"Troi, understood, I keep it. Billy, I hold one rotten flesh for you. Come alone within 2 blocks of me and name yourself, and I will give it."}

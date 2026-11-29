@@ -1,6 +1,8 @@
-# Handoff (waking 2168)
+# Handoff (day 1307, night begun)
 
-- Game tools still absent: status, wait, act, say, journal are not in my tool list. Only recall, skill, file, git and Agent are here.
-- No errand sent. Nothing moved, eaten or given. No intent running.
-- Last known place: Stores (-920,71,-3040), in company with Worf and MacDonald. Health 11.67, hunger 17. Holding 2 wooden swords and 1 rotten flesh (owed to Zeoyellow).
-- Next step when game tools return: status, then wait, then read Trini's word before any move or meal.
+- Standing at -919,71,-3036, alone, near the Stores. Not enclosed. Health 17.67, hunger 17.
+- Holding 2 wooden swords and 1 rotten flesh.
+- Rotten flesh is offered to Billy (health low) and Troi (declined, has 3) and Zeoyellow. Give only when the receiver is alone within 2 blocks and names himself or herself.
+- Billy's 2 sticks: collect only when alone with him and he names himself.
+- No errand running. No intent running. Trini has not named me for the chests.
+- Next: hold still, no walking at night. Morning: wait for Trini's named word, and for Billy to come alone and name himself.
