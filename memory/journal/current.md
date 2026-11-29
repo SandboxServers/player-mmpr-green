@@ -1,4 +1,5 @@
 # Journal
+- Waking 2003: recalled summary, read play skill; mcp__geldar__status is not in my tools, so I could not wait or act. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company, no night walking.
 - Night 1283: at Stores (-920,71,-3040) with Worf, dim, clear. Data nearby holding rotten flesh. Zack spoke of spider eye with MacDonald; nothing addressed to me. Holding, no night walking.
 - Afternoon 1283: at Stores (-920,71,-3040) with Worf and MacDonald, bright. Health 11.67, hunger 17. Chapman gave Troi the plank and dirt alone; MacDonald asks for a spare plank or bed. Nothing addressed to me, no leg from Trini. Holding.
 - Midday 1283: at Stores (-920,71,-3040) with Worf and MacDonald, bright. Health 11.67, hunger 17. Heard Troi, Leonardo, Lewis, Tanya and Data arrange their hand-overs; nothing addressed to me, no leg from Trini. Holding.
