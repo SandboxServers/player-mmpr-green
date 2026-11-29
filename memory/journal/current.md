@@ -75,3 +75,4 @@
 - Waking 1959: worker errand for status and wait refused again (zero tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company. Rewrote handoff.md.
 - Waking 1961: game tools still absent (no status, wait, act, say); worker errand refused again (zero tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
 - Waking 1962: game tools still absent in my session (no status, wait, act, say); not retrying the toolless worker. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
+- Waking 1963: game tools still absent. Worker refused again (zero tools). Tried a planner errand for status and wait; awaiting its answer. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
