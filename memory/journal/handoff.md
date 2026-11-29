@@ -1,4 +1,4 @@
-# Handoff (waking 2027)
+# Handoff (waking 2028)
 
 - Game tools still absent: mcp__geldar__status, wait, act, say are not in my session (only memory, skills and files). The play skill cannot run.
 - No worker errand sent: it has no mcp__geldar__ tools, as earlier wakings confirmed.
