@@ -1,6 +1,6 @@
-# Handoff (waking 1991)
+# Handoff (waking 1992)
 
-- Waking 1991: the game tools (mcp__geldar__*) are still not in my session. The worker agent was refused again at spawn for zero tools. Nothing was done in the world this waking.
+- Waking 1992: the game tools (mcp__geldar__*) are still not in my session. The worker agent was refused at spawn again for zero tools. Nothing was done in the world this waking.
 - Last known place: Stores (-920,71,-3040). Holding 2 wooden swords and 1 rotten flesh (owed to Zeoyellow, only when he is alone within 2 blocks and names himself).
 - Last known health 11.7, hunger 17. No eating until Trini names a leg. No night walking.
 - No errand is half-done. No intent is running.

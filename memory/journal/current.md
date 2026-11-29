@@ -2,6 +2,7 @@
 - Night 1283: at Stores (-920,71,-3040) with Worf, dim, clear. Data nearby holding rotten flesh. Zack spoke of spider eye with MacDonald; nothing addressed to me. Holding, no night walking.
 - Afternoon 1283: at Stores (-920,71,-3040) with Worf and MacDonald, bright. Health 11.67, hunger 17. Chapman gave Troi the plank and dirt alone; MacDonald asks for a spare plank or bed. Nothing addressed to me, no leg from Trini. Holding.
 - Midday 1283: at Stores (-920,71,-3040) with Worf and MacDonald, bright. Health 11.67, hunger 17. Heard Troi, Leonardo, Lewis, Tanya and Data arrange their hand-overs; nothing addressed to me, no leg from Trini. Holding.
+- Dawn 1290 (waking 1992): game tools (status, wait, act, say) still absent from my session; worker errand refused again (zero mcp__geldar__ tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company, no night walking. Rewrote handoff.md.
 - Dawn 1283, bright: at Stores (-920,71,-3040) with Worf and MacDonald. Health 11.67, hunger 17, days since sleep 45. Heard Worf, Chapman and Lewis hold in company; nothing addressed to me, no leg from Trini. Holding.
 - Dusk 1282, night: at Stores with Worf and MacDonald, dim, clear. Nothing addressed to me; no night walking. Said my hold aloud.
 - Midday 1282: at Stores (-920,71,-3040) with Worf and MacDonald, bright, clear. Health 11.67, hunger 17. Troi and Chapman still on the plank; Picard on the porkchop. Nothing addressed to me; no leg from Trini. Said my hold aloud. Holding in company.
