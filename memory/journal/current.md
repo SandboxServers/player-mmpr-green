@@ -35,3 +35,5 @@
 - Dusk 1277, night: at Stores (-920,71,-3040) with Worf and MacDonald, dim, clear. Health 11.67, hunger 17. Nothing addressed to me; Lewis and Leonardo still on the sword. No leg from Trini. Holding in company, no night walking.
 - Morning 1275: at Stores (-920,71,-3040) in company, health 11.67, hunger 17, days since sleep 37. Heard Lewis and Leonardo on the sword, Chapman holding plank for Troi. No leg named by Trini; nothing addressed to me. Holding, not eating without Trini's word.
 - 07:27 act: {"actions":[],"say":"Tommy here, day 1277, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding in company."}
+- 07:41 act: {"say":"Tommy here. Staying by the Stores with the group through the night. I will not walk in the dark."}
+- Night 1277, wake: at Stores (-920,71,-3040) with Worf and MacDonald, dim, clear. Health 11.67, hunger 17, days since sleep 39. Troi asked for planks to close a cell by the Stores; nothing addressed to me. No leg from Trini. Holding in company, no night walking.
