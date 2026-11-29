@@ -70,3 +70,4 @@
 - Waking 1949: game tools still absent. Tried the worker for a status errand; it has no tools either. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
 - Waking 1954: game tools still absent (no status, wait, act, say here). Worker errand failed again, zero tools. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
 - Waking 1956: game tools still absent; worker errand refused again (zero tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
+- Waking 1957: status tool missing (mcp__geldar__status not in session); worker refused again (zero tools). Did not move, eat or give. Wrote handoff.md. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
