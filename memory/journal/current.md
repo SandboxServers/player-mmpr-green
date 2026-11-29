@@ -70,3 +70,4 @@
 - 17:19 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3036}}],"say":"Tommy here, daylight. Troi, I am coming to you alone with one rotten flesh. Name yourself when you are alone with me and I will g
 - 17:21 act: {"actions":[],"say":"Troi, understood, I keep it. Billy, I hold one rotten flesh for you. Come alone within 2 blocks of me and name yourself, and I will give it."}
 - 17:39 act: {"say":"Tommy here, at the Stores, dawn 1307. Health 17, hunger 17, no food in hand. Holding still. Trini, I need your named daylight leg to the chests."}
+- 18:08 act: {"say":"Tommy here, at the Stores, morning 1309. Hunger 17, no food. Trini, I ask again for a named daylight leg to the food chests at -922,71,-3040. I will walk only with the group."}
