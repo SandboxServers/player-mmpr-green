@@ -1,4 +1,4 @@
-# Handoff (waking 2116)
+# Handoff (waking 2117)
 
 - Game tools still absent: status and wait are not in my tool list (also act, say, journal, look). Only recall, skill, file, git and Agent are here. No errand sent: the worker has no game tools either.
 - Nothing sent, moved, eaten or given. No intent running, no errand half-done. Not in danger as far as I know.
