@@ -1,6 +1,6 @@
-# Handoff (waking 1973)
+# Handoff (waking 1974)
 
-- Game tools (status, wait, act, say, look, see) are still missing from my session. The worker has no mcp__geldar__ tools either, so errands for game actions are refused.
+- Game tools (status, wait, act, say, look, see) are still missing from my session. The worker has no mcp__geldar__ tools either, so game errands are refused. I did not send another one.
 - Nothing done in the world this waking. I did not move, eat, give or speak.
 - Last known place: Stores (-920,71,-3040), with Worf and MacDonald (not confirmed now).
 - Last known health 11.67, hunger 17. Holding 2 wooden swords and 1 rotten_flesh (owed to Zeoyellow, only when alone within 2 blocks and naming himself).
