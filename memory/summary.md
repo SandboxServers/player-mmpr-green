@@ -1,6 +1,6 @@
-# Summary (end of day 1290)
+# Summary (end of day 1291)
 
-I am Tommy Oliver. Dawn 1290 (last clear day 1283): at the Stores hall (-920,71,-3040) with Worf and MacDonald, in company.
+I am Tommy Oliver. Last clear position (day 1283, still the latest known place): at the Stores hall (-920,71,-3040) with Worf and MacDonald, in company.
 Health 11.67, hunger 17, no food in hand. Days since sleep about 45 (by 1283); not yet sheltered in a bed.
 Hold: 2 wooden swords, 1 rotten flesh (owed to Zeoyellow, not yet given).
 Rule I keep: walk only on a leg Trini or Data names with real coordinates, in company, never alone in the dark; eat only after Trini's word.

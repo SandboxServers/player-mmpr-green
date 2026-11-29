@@ -1,4 +1,4 @@
-# Goals (day 1290), ranked
+# Goals (day 1291), ranked
 
 1. Stay alive: keep out of reach of endermen, never walk alone in the dark, and eat only after Trini's word. Reason: I died on 1236, nearly died on 1247, and hunger is 17 with no food in hand.
 2. Get food: ask Trini for a named daylight leg to the food chests at -922,71,-3040, with the group. Reason: no named leg has come since 1264, and hunger is the real need.
