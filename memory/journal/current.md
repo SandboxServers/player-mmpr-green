@@ -1,4 +1,5 @@
 # Journal
+- Waking 2025: recalled summary, read play skill; status, wait, act, say still not in my tools (only memory, skills, files). No errand sent (worker has none). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company, no night walking.
 - Waking 2014: recalled summary, read play skill; mcp__geldar__status still "No such tool available". No errand sent (worker has no game tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company, no night walking. Handoff rewritten.
 - Waking 2005: recalled summary, read play skill; mcp__geldar__status does not exist in my session, so I could not wait or act. No errand sent (worker has no game tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company, no night walking.
 - Waking 2003: recalled summary, read play skill; mcp__geldar__status is not in my tools, so I could not wait or act. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company, no night walking.
