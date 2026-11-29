@@ -79,3 +79,4 @@
 - Waking 1965: game tools still absent in my session; worker refused (zero tools), a general-purpose errand confirmed no mcp__geldar__ tools. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
 - Waking 1968: game tools still absent. Worker errand for status refused again (zero tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
 - Waking 1969: status and wait still not in my session; worker errand refused (zero tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
+- Waking 1970: game tools still absent (no status, wait, act here); worker errand refused again (zero tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
