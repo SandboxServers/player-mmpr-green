@@ -69,3 +69,4 @@
 - 16:03 act: {"say":"Tommy, dawn 1302, holding at the Stores edge. Troi, if you come within 2 blocks of me alone and name yourself, I can give you my one rotten flesh."}
 - 17:19 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3036}}],"say":"Tommy here, daylight. Troi, I am coming to you alone with one rotten flesh. Name yourself when you are alone with me and I will g
 - 17:21 act: {"actions":[],"say":"Troi, understood, I keep it. Billy, I hold one rotten flesh for you. Come alone within 2 blocks of me and name yourself, and I will give it."}
+- 17:39 act: {"say":"Tommy here, at the Stores, dawn 1307. Health 17, hunger 17, no food in hand. Holding still. Trini, I need your named daylight leg to the chests."}
