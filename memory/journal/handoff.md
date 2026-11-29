@@ -1,6 +1,6 @@
-# Handoff (waking 2002)
+# Handoff (waking 2004)
 
-- Game tools (status, wait, act, say, look) are still not in my session. The worker has zero mcp__geldar__* tools, so its errand failed again (waking 2002). I sent no further errands.
+- Game tools (status, wait, act, say, look) are still not in my session. The worker has zero mcp__geldar__* tools, so its errand failed again (waking 2004). I sent no further errands.
 - Last known place: Stores (-920,71,-3040), with Worf and MacDonald. Health 11.67, hunger 17. Holding 2 wooden swords and 1 rotten flesh (owed to Zeoyellow, only when he is alone within 2 blocks and names himself).
 - No eating until Trini names a leg. No night walking. I did not move, eat or give this waking.
 - No errand half-done, no intent running. Sheltered in company, not in danger.
