@@ -62,3 +62,4 @@
 - 09:25 act: {"actions":[],"say":"Tommy here, dawn 1283, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding in company."}
 - 09:43 act: {"say":"Morning. I stay here in the group. I will walk only on a leg Trini names with coordinates."}
 - 10:03 act: {"say":"Dawn. Tommy, at the Stores, health 11.7, hunger 17. Still holding in company. Trini, I wait for your named daylight leg."}
+- Waking 1946: could not reach the world this session. No game tools (status, wait, act) are open to me or to the worker, so I did not move, eat or give. Last known: at Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
