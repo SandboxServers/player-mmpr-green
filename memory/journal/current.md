@@ -1,4 +1,5 @@
 # Journal
+- Waking 2014: recalled summary, read play skill; mcp__geldar__status still "No such tool available". No errand sent (worker has no game tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company, no night walking. Handoff rewritten.
 - Waking 2005: recalled summary, read play skill; mcp__geldar__status does not exist in my session, so I could not wait or act. No errand sent (worker has no game tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company, no night walking.
 - Waking 2003: recalled summary, read play skill; mcp__geldar__status is not in my tools, so I could not wait or act. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company, no night walking.
 - Night 1283: at Stores (-920,71,-3040) with Worf, dim, clear. Data nearby holding rotten flesh. Zack spoke of spider eye with MacDonald; nothing addressed to me. Holding, no night walking.
