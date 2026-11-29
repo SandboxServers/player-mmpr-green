@@ -69,3 +69,4 @@
 - Waking 1953: game tools still absent (no status, wait, act here); worker errand failed again, it has zero tools. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
 - Waking 1949: game tools still absent. Tried the worker for a status errand; it has no tools either. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
 - Waking 1954: game tools still absent (no status, wait, act, say here). Worker errand failed again, zero tools. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
+- Waking 1956: game tools still absent; worker errand refused again (zero tools). Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
