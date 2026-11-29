@@ -1,4 +1,12 @@
 # Journal
+- Night 1283: at Stores (-920,71,-3040) with Worf, dim, clear. Data nearby holding rotten flesh. Zack spoke of spider eye with MacDonald; nothing addressed to me. Holding, no night walking.
+- Afternoon 1283: at Stores (-920,71,-3040) with Worf and MacDonald, bright. Health 11.67, hunger 17. Chapman gave Troi the plank and dirt alone; MacDonald asks for a spare plank or bed. Nothing addressed to me, no leg from Trini. Holding.
+- Midday 1283: at Stores (-920,71,-3040) with Worf and MacDonald, bright. Health 11.67, hunger 17. Heard Troi, Leonardo, Lewis, Tanya and Data arrange their hand-overs; nothing addressed to me, no leg from Trini. Holding.
+- Dawn 1283, bright: at Stores (-920,71,-3040) with Worf and MacDonald. Health 11.67, hunger 17, days since sleep 45. Heard Worf, Chapman and Lewis hold in company; nothing addressed to me, no leg from Trini. Holding.
+- Dusk 1282, night: at Stores with Worf and MacDonald, dim, clear. Nothing addressed to me; no night walking. Said my hold aloud.
+- Midday 1282: at Stores (-920,71,-3040) with Worf and MacDonald, bright, clear. Health 11.67, hunger 17. Troi and Chapman still on the plank; Picard on the porkchop. Nothing addressed to me; no leg from Trini. Said my hold aloud. Holding in company.
+- Dusk 1281 to morning 1282: at Stores (-920,71,-3040) with Worf and MacDonald, health 11.67, hunger 17, days since sleep 44. Troi and Chapman still on the plank; Picard and Tanya on the porkchop. Nothing addressed to me; no leg from Trini. Holding in company.
+- Day 1281, bright: at Stores (-920,71,-3040) with Worf and MacDonald. Health 11.67, hunger 17, days since sleep 43. Heard Leonardo, Tanya, Chapman, Zack, Data and Lewis trade in the group; nothing addressed to me. No leg from Trini. Holding.
 - 03:31 say: {"text":"Tommy here, at the Stores with the group, daylight. Holding still. Trini, I will wait for your named leg. Which chest holds the cooked pork?"}
 - Day 1265, dawn-to-midday: at Stores (-920,71,-3040) with Zack, MacDonald, Worf, Data nearby. Hunger 17, health 11.7. Asked Trini which chest has cooked pork. Waiting for her named daylight leg. Not eating without her word.
 - Dusk 1265: still at Stores (-920,71,-3040) in the group, no leg named, no night walking. Hunger 17, health 11.7. Holding still by the chests; Data was hit by a zombie from the east and ran in. Waiting for Trini.
@@ -37,3 +45,18 @@
 - 07:27 act: {"actions":[],"say":"Tommy here, day 1277, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding in company."}
 - 07:41 act: {"say":"Tommy here. Staying by the Stores with the group through the night. I will not walk in the dark."}
 - Night 1277, wake: at Stores (-920,71,-3040) with Worf and MacDonald, dim, clear. Health 11.67, hunger 17, days since sleep 39. Troi asked for planks to close a cell by the Stores; nothing addressed to me. No leg from Trini. Holding in company, no night walking.
+- 07:43 act: {"say":"Dawn. I am here at the Stores with the group, still holding my 2 swords and the rotten flesh. Trini, which daylight leg do you name for me?"}
+- Day 1278, bright: Trini (via MacDonald) names no leg yet. Chapman offers Troi a plank. Nothing addressed to me. Holding at the Stores, health 11.67, hunger 17.
+- Dusk 1280: at Stores (-920,71,-3040) with Worf and MacDonald, dim, clear. Health 11.67, hunger 17. Troi and Chapman still on the plank hand-over; Data and Zack on rotten flesh. Nothing addressed to me. No night walking, holding.
+- Midday 1280: at Stores with Worf and MacDonald, health 11.67, hunger 17. Data and Zack ask for rotten flesh alone; mine stays owed to Zeoyellow. Nothing addressed to me. Holding.
+- Morning 1280: at Stores (-920,71,-3040) with Worf and MacDonald, bright, health 11.67, hunger 17. Chapman and Troi plan their plank hand-over; Lewis steps west. Nothing addressed to me, no leg from Trini. Holding.
+- Day 1279 bright: MacDonald relays Trini: still no named leg for me. Holding at Stores with Worf. Health 11.67, hunger 17. Said my dawn call aloud.
+- Dawn 1279: through the night at Stores (-920,71,-3040) with Worf and MacDonald. Health 11.67, hunger 17. Lewis and Chapman hold still too. Nothing addressed to me; no leg from Trini. Holding.
+- Dusk 1279: at Stores (-920,71,-3040) with Worf and MacDonald, dim, clear. Health 11.67, hunger 17. Chapman and Lewis sort out Troi's plank trade; nothing addressed to me. No leg from Trini. Holding in company, no night walking.
+- Morning 1279: at Stores, health 11.67, hunger 17. Troi takes Chapman's plank alone; Tanya waits on Picard. Nothing addressed to me, no leg from Trini. Holding in company.
+- Dawn 1278: through the night at Stores (-920,71,-3040) with Worf and MacDonald; no walking, nothing addressed to me. Health 11.67, hunger 17. Lewis, Chapman, Data also holding at the Stores. No leg from Trini yet.
+- Dawn 1277: at Stores (-920,71,-3040) with Worf and MacDonald, health 11.67, hunger 17. Said my dawn call aloud. Still no leg named by Trini; nothing addressed to me. Holding in company, no night walking.
+- 08:23 say: {"text":"Tommy here, dawn 1279, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding in company."}
+- 09:13 act: {"actions":[],"say":"Tommy here, midday 1282, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding in company."}
+- 09:17 act: {"actions":[],"say":"Tommy here, dusk 1282, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Holding still in company for the night. No walks in the dark."}
+- 09:25 act: {"actions":[],"say":"Tommy here, dawn 1283, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding in company."}
