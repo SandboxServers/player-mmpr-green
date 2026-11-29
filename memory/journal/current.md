@@ -64,4 +64,5 @@
 - 10:03 act: {"say":"Dawn. Tommy, at the Stores, health 11.7, hunger 17. Still holding in company. Trini, I wait for your named daylight leg."}
 - Waking 1946: could not reach the world this session. No game tools (status, wait, act) are open to me or to the worker, so I did not move, eat or give. Last known: at Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
 - Waking 1950: the play skill calls status and wait, but I have no such tools in this session (only memory, skills, files, and the worker, which has none either). Could not look or act. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
+- Waking 1951: game tools (status, wait, act, look, say) still not in this session; no worker errand possible either. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
 - Waking 1949: game tools still absent. Tried the worker for a status errand; it has no tools either. Did not move, eat or give. Last known unchanged: Stores (-920,71,-3040), health 11.67, hunger 17, holding in company.
