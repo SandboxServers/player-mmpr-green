@@ -25,3 +25,5 @@
 - Dusk 1273: Zeoyellow declined MacDonald's spider eye (poison, low health). Troi and Chapman plan a plank hand-over. Tommy not addressed. No night walking; holding in company, not enclosed, so no sleep yet.
 - 06:23 say: {"text":"Tommy, morning 1273, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding still in company."}
 - Day 1274 to dusk: still at Stores (-920,71,-3040) in company. Zeoyellow took one bread from the north chest, as the sign allows. Nothing addressed to Tommy; no leg named. Thunder at dusk. Days since sleep 36. Health 11.67, hunger 17. Holding.
+- 06:41 say: {"text":"Tommy here, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding still in company."}
+- Day 1274 dusk, thunder: still at Stores (-920,71,-3040) with Worf and MacDonald. Nothing addressed to me; no leg named. Said my hold aloud again. Holding, not eating without Trini's word.
