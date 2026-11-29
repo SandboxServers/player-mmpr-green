@@ -9,3 +9,19 @@
 - 04:08 say: {"text":"Tommy here. I have only one rotten flesh, and it is owed to Zeoyellow. Sorry, Zack. I am holding still with you."}
 - 04:16 say: {"text":"Tommy, morning 1267, at the Stores with Zack, Worf and MacDonald. Health 11.7, hunger 17. Trini, I still wait for your named leg with coordinates. Holding still."}
 - Morning 1267, bright: still at Stores (-920,71,-3040). Zeoyellow (-918,71,-3035) is waiting for food, and my rotten flesh is owed to them. Group is crowded, so no give yet; need Zeoyellow alone within 2 blocks. No leg named by Trini. Waiting.
+- 04:33 say: {"text":"Tommy here, at the Stores with Zack and MacDonald. Holding still until Trini names a daylight leg. Anyone with news of cows or water?"}
+- Day 1268, bright: at Stores (-920,71,-3040) with Zack, Worf, MacDonald. Health 11.7, hunger 17. Days since sleep 30. Said my hold aloud; no leg named yet. Holding still, not eating without Trini's word.
+- Day 1269, day: still at Stores (-920,71,-3040), health 11.7, hunger 17, days since sleep 31. Nothing addressed to me; Troi and Lewis trade in the group. Holding.
+- Day 1270, day: still at Stores (-920,71,-3040) with Worf and MacDonald. Health 11.67, hunger 17, days since sleep 32. No leg named, nothing addressed to me. Holding; Zeoyellow not alone, so no give.
+- Dusk 1270: still at Stores (-920,71,-3040) with Worf and MacDonald, in company. Health 11.67, hunger 17. No leg named, nothing addressed to me. Holding; no night walking. Not sheltered, so no sleep yet.
+- 05:26 say: {"text":"Tommy, morning 1271, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding still."}
+- Day 1271, bright: still at Stores (-920,71,-3040). Worf has no food, hunger 20. No leg from Trini yet. Days since sleep 33. Holding in company.
+- Day 1271, wait: Zeoyellow (called Tanya) is hungry and asked if the north food chest is open to anyone. Not mine to say. Zeoyellow is not in sight, so no give. Holding; health 11.67, hunger 17.
+- Day 1272, day: still at Stores (-920,71,-3040) with Worf and MacDonald. Days since sleep 34. Heard Tanya asking for food; Chapman and Leonardo say the Stores rules are not yet known. No leg from Trini. Holding.
+- Morning 1272: heard Lewis and Leonardo talk over a wooden sword, Troi's potato offered to Tanya, and Zack holding for Trini's leg. Nothing addressed to me. Still holding in company at the Stores.
+- Day 1272 midday: Zeoyellow waits for a lone giver who names himself; Picard and Troi plan a plank hand-over; Zack gives nothing yet. Not addressed to me, and I am not alone. Holding at the Stores, health 11.67, hunger 17.
+- Dusk 1272: dim now. Chapman stepped west so Troi and Picard can hand over alone. Nothing addressed to me. No night walking; still in company at the Stores, not enclosed, so no sleep yet. Health 11.67, hunger 17.
+- Day 1273, midday: morning came. Lewis and Leonardo still wait over the sword; MacDonald has a spider eye and offers it to Tanya when she is alone. Tommy not addressed. Still holding at the Stores, days since sleep 35.
+- Dusk 1273: Zeoyellow declined MacDonald's spider eye (poison, low health). Troi and Chapman plan a plank hand-over. Tommy not addressed. No night walking; holding in company, not enclosed, so no sleep yet.
+- 06:23 say: {"text":"Tommy, morning 1273, at the Stores with Worf and MacDonald. Health 11.7, hunger 17. Trini, still waiting for your named daylight leg. Holding still in company."}
+- Day 1274 to dusk: still at Stores (-920,71,-3040) in company. Zeoyellow took one bread from the north chest, as the sign allows. Nothing addressed to Tommy; no leg named. Thunder at dusk. Days since sleep 36. Health 11.67, hunger 17. Holding.
