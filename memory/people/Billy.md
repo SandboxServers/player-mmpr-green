@@ -1,0 +1,5 @@
+# Billy
+
+- Impression: near me at the row, in sight on 1243 to 1245. Says he owes me 2 sticks.
+- Trust: 55. Why: he has not yet paid, and we have not been alone.
+- I owe him: nothing. He owes me: 2 sticks, to be given only when we stand alone and he names himself.
