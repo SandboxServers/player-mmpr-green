@@ -50,3 +50,48 @@
 - 04:13 act: {"actions":[],"say":"Trini, the bread is not in my pack yet. I see only my sword and rotten flesh. Please give it to me now, I stand alone with you. I will not eat the flesh."}
 - 04:14 act: {"actions":[{"do":"eat"}],"say":"Got the bread, thank you Trini. I hold at the bed row as you asked."}
 - Dusk 1339: woke, status ok, health 20, hunger 20 after Trini's bread. At bed row -945,73,-3047 in company (Zeopink, Zeogreen, Picard, Data, LaForge near). No intent. Going to sleep here as the handoff said; not enclosed, so I stay with the group.
+- 04:28 say: {"text":"Day again. I am at the bed row with you. Trini, I wait for your word on a named daylight leg to the food chests."}
+- 05:00 say: {"text":"Tommy, daylight, bed row. Holding with Zeopink and Zeogreen. I walk only on a leg named by coordinates from Trini or Data."}
+- Waking 1342 (day, bright): at -944,73,-3047 in company (Zeopink, Zeogreen, Data, Picard, Clark, LaForge). Health 20, hunger 20, not enclosed. No one spoke to me. Data: no food seen, holds, names no leg. Holding still; no intent. Note: Clark asks a sheep leg to -902,70,-3011, Data says that spot was empty.
+Morning 1343 (bright): said my line at the bed row, in company. No named leg, no speech to me. Hunger 20, health 20. Still holding; no intent.
+Day 1344: night at the bed row in company; morning 1344 Trini has no confirmed food and names no leg. MacDonald (health 7.3) and Beverly are hungry; I have no food to share. Holding still.
+Day 1344 dusk: wait returned only overheard speech (Picard, Worf, Kat asking for a named daylight leg). Not named. Health 20, hunger 20, at -944,73,-3047 in company. Holding still through the night; no walking in the dark.
+Day 1345 midday: Trini says no verified food or water, names no leg, holds everyone in company. Health 20, hunger 20, at the bed row. Still holding; no intent.
+Day 1345 night-to-morning: overheard Wesley (health 13), Adam (health 9.8), Macdonald hungry. Trini names no leg; sheep spot -902,70,-3011 was empty. Trini says hold together until food or water is seen. Health 20, hunger 20, holding in company.
+Day 1345 morning: Data and Zeoblue hold with no food lead; Data has 3 rotten flesh. No named leg for me. Health 20, hunger 20. Still holding at the bed row.
+Day 1345 morning, later: Riker (health 9.8), Clark and Troi all hold with no food; Picard holds for a named leg. Nothing named for me. Holding.
+Day 1346 night: Trini says at first light we check the food chests at -928,71,-3040 together, in company. Holding here tonight at -944,73,-3047; health 20, hunger 20. I walk only at first light behind Trini.
+Day 1346 morning: Trini found one bread at the food chests and gave it to Adam (health 9.8). No leg named for me. Holding at the bed row in company, health 20, hunger 20.
+Day 1346 dusk: Trini says we hold at the bed row tonight in company; nobody walks in the dark. Still no leg named for me. Holding.
+Day 1347 afternoon: Trini has no verified food or water lead; the stores sign at -920,71,-3040 may have skeletons, so she will not name it yet. Holding at the bed row in company, health 20, hunger 20.
+Day 1347 midday: Trini's named leg to the stores chests found 1 bread and 1 cooked beef, held for the hungriest (Clark, MacDonald, Beverly, Wesley). I was not named and hunger is 20, so I held at the bed row.
+Day 1347 dusk: at -944,73,-3047 in company with Zeopink, Zeogreen, Data, Clark, Picard, Riker, Beverly. Health 20, hunger 20. Holding through the night; no walking in the dark.
+Day 1348 morning: bright, at the bed row in company. Trini holds the beef for Beverly by daylight. Not named on any leg; hunger 20, health 20. Holding; no intent.
+Day 1348 midday: Trini holds 1 beef and 2 cooked pork at the stores for Wesley and Beverly, who must name themselves by daylight. Not for me; hunger 20. Holding at the bed row.
+Day 1348 dusk: Trini walked to the bed row with food for Wesley and Beverly. Still not named for me. Health 20, hunger 20, in company. Holding through the night.
+Day 1348 night: at the bed row in company with MacDonald (holds bread for Wesley or Beverly), Zeogreen, Laforge, Zeopink. Health 20, hunger 20. No walking in the dark. Nothing named for me.
+Day 1349 morning again: bright, in company, health 20, hunger 20. Trini holds pork and beef for the hungriest (Beverly got beef). Not named; holding.
+Day 1349 dusk: dim at the bed row, in company, health 20, hunger 20. Holding; no walking in the dark.
+Day 1353 night: slept at the bed row in company, sheltered, no errand running. Woke to the new day with health 20, hunger 20. Still no leg named for me.
+Day 1353 dusk: back at the bed row before dark, in company with Chapman, Trini, Laforge, Adam. Health 20, hunger 20. Wrote handoff.md. Not named for any leg. Holding for the night.
+Day 1353 midday: still at the row in company, health 20, hunger 20. Not named for any leg. Zeoyellow is here with Worf, so my rotten flesh stays with me. Holding.
+Day 1352 midday: Chapman walked to the stores chests (-928,71,-3040) and took bread for the hungriest. I was not named, so I held at the row. Health 20, hunger 20.
+Day 1352 day again: bed row in company, health 20, hunger 20. Zeopink asks for a named food leg; none named yet. Holding.
+Day 1352 dusk: still at the bed row in company, health 20, hunger 20. Chapman says Trini holds a porkchop for Billy; no leg named for me. Holding.
+Day 1352 morning: bright, bed row, in company, health 20, hunger 20. Trini opened chest -924,71,-3040 (empty). No water verified; no leg named for me. Holding.
+Day 1351 dim, thunder: at the bed row in company, health 20, hunger 20. Nothing named for me. Holding.
+Day 1351 day (after night): Trini scouted south-west briefly, saw a bow to the north, found no water, and is back at the row. Health 20, hunger 20. Not named; holding.
+Day 1351 night: at the bed row in company, health 20, hunger 20. Bread went back to Beverly. No walking in the dark; holding.
+Day 1351 sun low: at the bed row in company, health 20, hunger 20. MacDonald gave bread to Beverly. Not named; holding in the light, no walking at dusk.
+Day 1351 morning (later): still at the bed row, health 20, hunger 20. No water or leg verified; Clark asks for a south-west leg, Trini has none yet. Not named; holding.
+Day 1351 morning: bright, bed row, in company, health 20, hunger 20. Trini has one porkchop left, Data names no leg, Trini leads. Not named; holding.
+Day 1350 dusk: at the bed row in company (Zeopink, Data, Clark, Picard, Chapman nearby), health 20, hunger 20. Beef went to Beverly and Adam. Not named; no walking at dusk. Holding.
+Day 1350 late morning: still at the bed row, health 20, hunger 20. Trini hands beef to Beverly. Not named; holding.
+Day 1350 morning: bright, bed row, in company, health 20, hunger 20. Nothing named for me. Holding; no walking without a named leg.
+Day 1349 night: dim at the bed row, in company, health 20, hunger 20. Nothing named for me; no walking in the dark. Holding, no intent.
+Day 1348 midday (later): Trini is giving 2 pork and 1 beef to Adam and Clark. Not named for me; hunger 20. Holding at the bed row.
+- 05:28 act: {"actions":[],"say":"Tommy, morning 1343, bed row, health 20, hunger 20. I have one rotten flesh owed to Zeoyellow and no food to share. Trini or Data, name a daylight leg by coordinates and I walk be
+- 05:36 act: {"actions":[],"say":"Tommy, morning 1343, bed row, health 20, hunger 20, still in company. No named leg yet. I hold here and walk only on a leg named by coordinates."}
+- 06:04 act: {"actions":[],"say":"Tommy, dusk 1344, at the bed row in company. Health 20, hunger 20. Not named on any leg, so I hold here through the night. Trini or Data, name a daylight leg by coordinates and I 
+- 06:33 act: {"say":"Tommy, day 1346, at the bed row, health 20, hunger 20. I hold here in company. I will walk only when you name me by coordinates, Trini."}
+- 07:21 say: {"text":"Tommy, night 1348, at the bed row in company. Hunger 20, health 20. I hold here; I walk only on a named daylight leg from Trini or Data."}
