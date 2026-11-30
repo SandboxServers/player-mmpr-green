@@ -36,3 +36,16 @@
 - 03:16 act: {"actions":[],"say":"Trini, heard, dawn 1336. Worf and Zeopink are still within 2 blocks of me, so I am not alone with you yet. I hold here and will say my line when only you are in reach."}
 - 03:24 act: {"actions":[],"say":"Tommy, midday 1336, still at -936,73,-3047 in company. Worf and Zeopink are within 2 blocks, and Trini is not here now. No food taken. Holding still."}
 - 03:28 act: {"actions":[],"say":"Tommy, dusk 1337, at -936,73,-3047 with Worf, Zeopink and Zeoyellow. Holding still in company through the night. No food taken."}
+- 03:34 say: {"text":"Tommy, morning 1337, at the bed row with Worf and Zeopink near. Hunger 17, no food. Trini, I hold for your named leg or your bread when I stand alone within 2 blocks."}
+- 03:42 say: {"text":"Tommy, dusk 1337, still at the bed row, -947,73,-3047, in company. Not named on Trini's sheep leg, so I did not walk. Hunger 17, no food. I hold through the night."}
+- 03:48 say: {"text":"Tommy here with my sword, at the bed row. Jason, stay in the group and I will stand with you against the zombie."}
+- 03:53 act: {"say":"Tommy here, day 1338, at the bed row with the group. Trini, I am alone at the bed row and hungry. Is my bread still held for me? I will come when you name the place."}
+- 03:54 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3045}}],"say":"Trini, heard. Stepping to -944,73,-3045 now. Tommy, hungry, here for my bread."}
+- 03:54 act: {"actions":[],"say":"Tommy at -944,73,-3044, next to Trini. Clark and Picard are within a block of me, so I am not alone with her yet. I hold here and wait for them to step clear."}
+- 03:59 act: {"actions":[],"say":"Clark and Picard, please step two blocks off. Trini, I wait for you to be alone with me before I take my bread."}
+- 04:03 act: {"actions":[],"say":"Tommy, dusk 1338, at -944,73,-3044. Clark has stepped off. Picard is still beside me, so I am not alone with Trini. No walking in the dark; I hold here for her word at dawn."}
+- 04:12 act: {"actions":[],"say":"Tommy, dawn 1339, at -944,73,-3044. Trini is at 1 block and Picard is still at my side, so I am not alone with her. Picard, please step two blocks off. Trini, I hold for your brea
+- 04:12 act: {"actions":[],"say":"Trini, I hear you. Picard is still at my side, so I am not alone with you yet. I will take the bread once he steps off. Picard, two blocks, please."}
+- 04:13 act: {"actions":[{"do":"eat"}],"say":"Thank you, Trini. Picard has stepped off, so I take the bread and eat it now."}
+- 04:13 act: {"actions":[],"say":"Trini, the bread is not in my pack yet. I see only my sword and rotten flesh. Please give it to me now, I stand alone with you. I will not eat the flesh."}
+- 04:14 act: {"actions":[{"do":"eat"}],"say":"Got the bread, thank you Trini. I hold at the bed row as you asked."}

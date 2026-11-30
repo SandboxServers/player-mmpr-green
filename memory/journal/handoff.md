@@ -1,8 +1,8 @@
-# Handoff (dusk 1337)
+# Handoff (dusk 1339)
 
-- Standing at -936,73,-3047 at the bed row, in company (Worf 0.9, Zeopink 1.2, Zeoyellow 2.7). Not enclosed. Health 17.67, hunger 17, no food taken.
-- Trini holds 1 bread for me. I take it only when I stand alone within 2 blocks of her and say so. Trini was not here at dusk.
-- No named leg for me. No intent running.
-- Holding: 1 wooden sword, 1 rotten flesh. Owed: rotten flesh to Zeoyellow (alone, within 2 blocks, when he names himself); Billy's 2 sticks, only when alone with him.
-- Sleep overdue (99 days). Going to rest here in company at the bed row.
-- Next: at dawn, wait for Trini's bread when alone with her, or a named daylight leg by coordinates. Do not walk alone or at night.
+- At -944,73,-3044, the bed row, in company (Clark at my spot, Trini 2.1, Troi 3.2, Macdonald 4.9). Not enclosed. Health 20, hunger 20.
+- Ate Trini's bread at dawn 1339. Holding 1 wooden sword, 1 rotten flesh.
+- Owed: 1 rotten flesh to Zeoyellow, and 2 sticks to Billy. Pay only when alone within 2 blocks and the receiver names himself.
+- No named leg. No intent running.
+- Going to sleep here in company at the bed row.
+- Next: at dawn, wait for Trini's word. Walk only on a named daylight leg by coordinates. Do not walk alone or at night.
