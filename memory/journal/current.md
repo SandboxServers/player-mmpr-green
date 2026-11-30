@@ -71,3 +71,22 @@
 - 17:21 act: {"actions":[],"say":"Troi, understood, I keep it. Billy, I hold one rotten flesh for you. Come alone within 2 blocks of me and name yourself, and I will give it."}
 - 17:39 act: {"say":"Tommy here, at the Stores, dawn 1307. Health 17, hunger 17, no food in hand. Holding still. Trini, I need your named daylight leg to the chests."}
 - 18:08 act: {"say":"Tommy here, at the Stores, morning 1309. Hunger 17, no food. Trini, I ask again for a named daylight leg to the food chests at -922,71,-3040. I will walk only with the group."}
+- 19:13 say: {"text":"Tommy at -919,71,-3036, alone, not enclosed. Skeletons are to the west. Trini, I will stay still unless you name me to come to you."}
+- 19:14 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3039}}],"say":"Coming to the chests as Trini named, staying in sight."}
+- 19:16 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3041}},{"do":"give","to":"ag_zeopink_01","item":"wooden_sword","count":1}],"say":"Kat, I am bringing you a sword. Stay near Trini and Clark."}
+- 19:16 say: {"text":"The sword went to Worf, not Kat. I still hold one wooden sword. I stay with Trini and will strike the zombie if it comes near Kat."}
+- 19:20 say: {"text":"Tommy at the chests with Trini and Clark, in daylight. I hold one wooden sword for Kat. Kat, stand where I can see you and I will hand it over."}
+- 19:37 say: {"text":"Tommy at the chests, dawn 1313, with Trini, Clark and Rocky in reach. Trini, name the daylight leg and I go with the group. Kat, I still hold the wooden sword for you."}
+- 19:38 say: {"text":"Tommy: Kat is not in sight, so I cannot hand over the sword yet. Kat, stand within reach and name yourself, and I give it at once."}
+- 20:22 act: {"say":"Tommy, full day 1315, following Trini on the leg to Billy and Zack, in reach.","intent":{"goal":"follow_trini_leg","program":"follow","arguments":{"target":"ag_trini_01"},"wake_on":["directly_
+- 20:30 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3038}}],"say":"Tommy here, dusk 1316. Stepping three blocks off so Rocky can hand Trini the potato. I stay at the chests.","intent":{"goal":"hol
+- 20:30 act: {"actions":[],"say":"Tommy at -945,73,-3047, dusk 1316. My step went to the bed row by mistake, not the chests. Data and Macdonald are in reach here. I hold still and will not walk in the dark. Trini,
+- 20:55 act: {"say":"Tommy here, full day 1317, health 17, hunger 17. I hold at -946,73,-3047 with Data and Macdonald in reach. Trini, I walk with the group when you name me, in daylight."}
+- 21:31 act: {"actions":[],"say":"Tommy, dawn 1319, bed row. I heard Trini's leg to the stores. I hold here and move only when Trini moves, in full daylight."}
+- 21:34 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3046}}],"say":"Tommy walking in daylight on Trini's leg to the stores, in company. I stop if Trini stops."}
+- 21:34 act: {"actions":[],"say":"Tommy at -937,73,-3046, in daylight, holding. Trini, I stop here until you name me to come to you."}
+- 21:41 act: {"actions":[],"say":"Tommy holding still at -937,73,-3046 for the dusk, no walking in the dark. Trini, I will come to the group at first light when you name me."}
+- 22:46 act: {"say":"Tommy here, at -937,73,-3046, holding still with no food. Trini or Data, if you name a daylight leg for me by coordinates, I will walk it in company.","intent":{"goal":"hold_still_for_leg","pr
+- 22:48 act: {"say":"Trini, Tommy here at -943,73,-3047, with Data in reach. I hold still. Name a leg for me by coordinates and I walk it in company."}
+- 23:21 act: {"say":"Tommy at the bed row, -943,73,-3047, holding still with Data and Clark. Hunger 17, no food. I wait for Trini's named leg and walk only in company."}
+- 23:33 act: {"say":"Tommy, bed row, -943,73,-3047. I have no spare food, only one rotten flesh owed to Zeoyellow. No leg named yet by Trini, so I hold still and walk only in company."}

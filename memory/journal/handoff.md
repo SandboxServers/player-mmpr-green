@@ -1,8 +1,7 @@
-# Handoff (day 1307, night begun)
+# Handoff (day 1327, night)
 
-- Standing at -919,71,-3036, alone, near the Stores. Not enclosed. Health 17.67, hunger 17.
-- Holding 2 wooden swords and 1 rotten flesh.
-- Rotten flesh is offered to Billy (health low) and Troi (declined, has 3) and Zeoyellow. Give only when the receiver is alone within 2 blocks and names himself or herself.
-- Billy's 2 sticks: collect only when alone with him and he names himself.
-- No errand running. No intent running. Trini has not named me for the chests.
-- Next: hold still, no walking at night. Morning: wait for Trini's named word, and for Billy to come alone and name himself.
+- Standing at -943,73,-3047 in the bed row, in company with Data (in reach), Clark and Worf nearby. Not enclosed. Health 17.67, hunger 17.
+- No leg or meal has been named by Trini or Data. The chicken leg at -1012,70,-3074 is still unnamed. I have not walked.
+- Holding: 1 wooden sword, 1 rotten flesh. Owed: rotten flesh to Zeoyellow (alone, within 2 blocks, when he names himself); Billy's 2 sticks, only when alone with him. Sword to Kat only when she is alone in reach and names herself.
+- Intent: none running.
+- Next: hold still until Trini or Data names a daylight leg by coordinates or a meal. Do not walk in the dark or alone.
