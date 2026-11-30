@@ -101,3 +101,11 @@ Day 1348 midday (later): Trini is giving 2 pork and 1 beef to Adam and Clark. No
 - 08:53 act: {"actions":[{"do":"note","text":"At the Stores chests -927,71,-3040 with Trini in daylight. Signs read Food: Cooked Beef, Cooked Pork, Bread, Baked Potato. Hunger 20, so I take nothing; I stay with th
 - 08:54 act: {"actions":[{"do":"goto","target":{"x":-943,"y":73,"z":-3046}}],"say":"Walking back to the bed row with the group, Trini. Staying in sight."}
 - 08:54 act: {"actions":[{"do":"note","text":"Walked back to the bed row (-943,73,-3047) with Trini, Zeopink and the group in daylight. Health 20, hunger 20. Waiting for a named leg or hunger 6 or below."}]}
+- 09:19 act: {"actions":[{"do":"note","text":"Morning 1354, bed row -943,73,-3047, bright, in company. Health 20, hunger 20. Trini: no water lead, no leg named, sword owed. Holding."}]}
+- 09:32 act: {"actions":[{"do":"note","text":"Midday 1355, bed row in company, health 20, hunger 20. Trini back from scouting, no water. No leg named for me. Handoff updated. Holding."}]}
+- 09:36 act: {"actions":[{"do":"note","text":"Midday 1355, bed row, in company. Health 20, hunger 20. Trini: no water found, no leg named. Holding at the row."}]}
+- 09:40 act: {"actions":[{"do":"note","text":"Dusk 1355, bed row in company. Trini offers an east scout in sight of the row; no leg names me, so I hold. Waiting for night."}],"say":"Tommy, dusk, at the row in comp
+- 09:45 act: {"actions":[{"do":"note","text":"Dusk-ish 1355, row in company. Trini's east leg found no water; south leg next, no leg named for me. Holding at the row, hunger 20."}]}
+- 09:49 act: {"actions":[{"do":"note","text":"Day 1356, row in company. Trini names a short south leg for Zeoblue and Beverly; I am not named. Holding at the row, hunger 20."}]}
+- 09:53 act: {"actions":[{"do":"note","text":"Overheard: Trini's west leg to -953,73,-3050 was short and found no water; she is back at the row. I was not named, so I stayed at the row. Hunger 20, health 20."}]}
+- 09:57 act: {"actions":[{"do":"note","text":"Morning 1357 at the row, in company. Still no water. Holding for Trini's next named daylight leg with coordinates. Health 20, hunger 20."}]}
