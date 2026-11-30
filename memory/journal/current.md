@@ -49,3 +49,4 @@
 - 04:13 act: {"actions":[{"do":"eat"}],"say":"Thank you, Trini. Picard has stepped off, so I take the bread and eat it now."}
 - 04:13 act: {"actions":[],"say":"Trini, the bread is not in my pack yet. I see only my sword and rotten flesh. Please give it to me now, I stand alone with you. I will not eat the flesh."}
 - 04:14 act: {"actions":[{"do":"eat"}],"say":"Got the bread, thank you Trini. I hold at the bed row as you asked."}
+- Dusk 1339: woke, status ok, health 20, hunger 20 after Trini's bread. At bed row -945,73,-3047 in company (Zeopink, Zeogreen, Picard, Data, LaForge near). No intent. Going to sleep here as the handoff said; not enclosed, so I stay with the group.
