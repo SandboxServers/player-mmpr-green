@@ -1,7 +1,8 @@
-# Handoff (day 1327, night)
+# Handoff (dusk 1337)
 
-- Standing at -943,73,-3047 in the bed row, in company with Data (in reach), Clark and Worf nearby. Not enclosed. Health 17.67, hunger 17.
-- No leg or meal has been named by Trini or Data. The chicken leg at -1012,70,-3074 is still unnamed. I have not walked.
-- Holding: 1 wooden sword, 1 rotten flesh. Owed: rotten flesh to Zeoyellow (alone, within 2 blocks, when he names himself); Billy's 2 sticks, only when alone with him. Sword to Kat only when she is alone in reach and names herself.
-- Intent: none running.
-- Next: hold still until Trini or Data names a daylight leg by coordinates or a meal. Do not walk in the dark or alone.
+- Standing at -936,73,-3047 at the bed row, in company (Worf 0.9, Zeopink 1.2, Zeoyellow 2.7). Not enclosed. Health 17.67, hunger 17, no food taken.
+- Trini holds 1 bread for me. I take it only when I stand alone within 2 blocks of her and say so. Trini was not here at dusk.
+- No named leg for me. No intent running.
+- Holding: 1 wooden sword, 1 rotten flesh. Owed: rotten flesh to Zeoyellow (alone, within 2 blocks, when he names himself); Billy's 2 sticks, only when alone with him.
+- Sleep overdue (99 days). Going to rest here in company at the bed row.
+- Next: at dawn, wait for Trini's bread when alone with her, or a named daylight leg by coordinates. Do not walk alone or at night.
